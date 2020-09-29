@@ -1,4 +1,5 @@
-logbog til gruppe 1 T1
+Logbog til gruppe 1 T1.
+
 
 Log d.22/9  uge 39
 
