@@ -1,21 +1,28 @@
 Logbog til gruppe 1 T1.
 
 
+
 Log d.22/9  uge 39
 
-Aftaler mødetider tirsdag kl. 8.15.
+Aftaler:
+- Gruppen mødes hver tirsdag fra 8.15-8.30 og til og med forelæsningen 14.00 den pågældende dag.
 
-Vi skal lave en samarbejdsaftale og kigge på projektgrundlag + næste uge
-Vi har udarbejdet en gruppekontrakt, som skal lige gennemses af Anne Cathrine så hun kan komme med nogle inputs
+Den følgende uge:
+- Der skal udarbejdes en samarbejdsaftale og undersøge projektgrundlag.
+- En gruppekontrakt er blevet udarbejdet, som skal gennemses af Anne Cathrine (grundet hendes fravær), så hun har mulighed for, at komme med inputs.
  
-Fraværende: Anne Cathrine pga. hovedpine.
+Fraværende: Anne Cathrine, pga. hovedpine.
 
+------------------------------------------------------------------------------------------------------------------------
 
 Log d.29/9
 
-Vi har snakket med Henrik om hvordan vi kommer i gang med problemformuleringen.
-Vi har udarbejdet en problemanalyse og problemformulering.
-Vi har lavet et præsentation af projektgrundlag.
+- I dialog med Henrik (instruktor) ang. problemformulering.
+- Udarbejdet en problemanalyse og problemformulering.
+  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål.
+- Der blev skab en præsentation af projektgrundlaget.
+- Alt materiale blev gemt i en fælles Google Driv.
+- Der blev fundet relevant litteratur om fattigdom og ulighed.
 
 Bonus:
 Vi har spist hindbærsnitter.
@@ -23,3 +30,21 @@ Vi har spist hindbærsnitter.
 
 Fraværende: Ingen.
 
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 01.10
+
+Efter sidste møde d. 29.10, sendte gruppen nogle spørgsmål til Henrik (instruktor), for at få feedback på det udarbejdet projektgrundlag.
+
+Rettelser:
+- Problemformulering: 
+  Tidligere "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem?"
+  Nu:
+
+- Uddybede problemanalysen
+
+Fraværende: Ingen.
+
+------------------------------------------------------------------------------------------------------------------------
+
+Log d.
