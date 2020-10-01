@@ -18,11 +18,11 @@ Fraværende: Anne Cathrine, pga. hovedpine.
 Log d.29/9
 
 - I dialog med Henrik (instruktor) ang. problemformulering.
-- Udarbejdet en problemanalyse og problemformulering.
-  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål (se evt. det fælles Google driv, 
+- Udarbejdet en problemanalyse og problemformulering samt underspørgsmål.
+  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål (se evt. det fælles Google drive, 
   "Problemformulering" for brainstormen).
-- Der blev skab en præsentation af projektgrundlaget.
-- Alt materiale blev gemt i en fælles Google Driv.
+- Der blev skabt en præsentation af projektgrundlaget ("poster").
+- Alt materiale blev gemt i en fælles Google Drive.
 - Der blev fundet relevant litteratur om fattigdom og ulighed.
 
 Bonus:
@@ -40,6 +40,7 @@ Efter sidste møde d. 29.10, sendte gruppen nogle spørgsmål til Henrik (instru
 Rettelser:
 - Uddybede problemanalysen.
 - Udarbejdede et problemtræ.
+- Ændrede problemformuleringen.
 
 Fraværende: Ingen.
 
