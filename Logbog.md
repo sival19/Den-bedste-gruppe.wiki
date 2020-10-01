@@ -19,7 +19,8 @@ Log d.29/9
 
 - I dialog med Henrik (instruktor) ang. problemformulering.
 - Udarbejdet en problemanalyse og problemformulering.
-  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål.
+  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål (se evt. det fælles Google driv, 
+  "Problemformulering" for brainstormen).
 - Der blev skab en præsentation af projektgrundlaget.
 - Alt materiale blev gemt i en fælles Google Driv.
 - Der blev fundet relevant litteratur om fattigdom og ulighed.
