@@ -37,11 +37,8 @@ Log d. 01.10
 Efter sidste møde d. 29.10, sendte gruppen nogle spørgsmål til Henrik (instruktor), for at få feedback på det udarbejdet projektgrundlag.
 
 Rettelser:
-- Problemformulering: 
-  Tidligere "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem?"
-  Nu:
-
-- Uddybede problemanalysen
+- Uddybede problemanalysen.
+- Udarbejdede et problemtræ.
 
 Fraværende: Ingen.
 
