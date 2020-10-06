@@ -46,4 +46,15 @@ Fraværende: Ingen.
 
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d.
+Log d. 06.10
+
+Præsentation af projektgrundlag
+
+Grundet feedback blev følgende punkter ændret/modificeret:
+- Problemformulering: "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem, gennem et læringsspil?"
+- Uddybelse af metode punktet: Metode valg.
+
+Generelt:
+- Påbegyndte arbejde med problemanalysen.
+
+Fraværende: Ingen.
