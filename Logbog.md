@@ -53,8 +53,11 @@ Præsentation af projektgrundlag
 Grundet feedback blev følgende punkter ændret/modificeret:
 - Problemformulering: "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem, gennem et læringsspil?"
 - Uddybelse af metode punktet: Metode valg.
+- Rettelser af underspørgsmålene.
 
 Generelt:
 - Påbegyndte arbejde med problemanalysen.
+- Vi har fundet relevante kilder og "besvaret" underspørgsmålene.
+- Vi har snakket omkring spillets opbygning og hvad vi gerne vil have spillet skal indeholde.
 
 Fraværende: Ingen.
