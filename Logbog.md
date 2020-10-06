@@ -67,6 +67,15 @@ Brainstorm - ift. World of Zuul
   For tekst oversigt, se gruppe Google Drive, "Flow chart til skitse af spillet".
 
 
+Næste møde:
+- Efter efterårsferien (uge 42), gruppen mødes ikke i 42.
+
+
+Generelt:
+- En mail sendes til Henrik (instruktor) ang. den opdaterede poster, samt "flow chart" dokumentet, som der ønskes feedback på.
+- Posteren skal officielt afleveres fredag d. 09.10.20 og gruppen er opmærksom på dette.
+
+
 Fraværende: Ingen.
 ------------------------------------------------------------------------------------------------------------------------
 
