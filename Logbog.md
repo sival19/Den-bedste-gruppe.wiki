@@ -2,7 +2,7 @@ Logbog til gruppe 1 T1.
 
 
 
-Log d.22/9  uge 39
+Log d.22/9.20  uge 39
 
 Aftaler:
 - Gruppen mødes hver tirsdag fra 8.15-8.30 og til og med forelæsningen 14.00 den pågældende dag.
@@ -15,7 +15,7 @@ Fraværende: Anne Cathrine, pga. hovedpine.
 
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d.29/9
+Log d.29/9.20  uge 40
 
 - I dialog med Henrik (instruktor) ang. problemformulering.
 - Udarbejdet en problemanalyse og problemformulering samt underspørgsmål.
@@ -33,7 +33,7 @@ Fraværende: Ingen.
 
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d. 01.10
+Log d. 01.10.20  uge 40
 
 Efter sidste møde d. 29.10, sendte gruppen nogle spørgsmål til Henrik (instruktor), for at få feedback på det udarbejdet projektgrundlag.
 
@@ -46,18 +46,31 @@ Fraværende: Ingen.
 
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d. 06.10
+Log d. 06.10.20  uge 41
 
 Præsentation af projektgrundlag
 
-Grundet feedback blev følgende punkter ændret/modificeret:
+Grundet feedback efter præsentationen blev følgende punkter ændret/modificeret:
 - Problemformulering: "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem, gennem et læringsspil?"
-- Uddybelse af metode punktet: Metode valg.
-- Rettelser af underspørgsmålene.
+- Uddybelse/ændring af metode punktet.
 
-Generelt:
-- Påbegyndte arbejde med problemanalysen.
-- Vi har fundet relevante kilder og "besvaret" underspørgsmålene.
-- Vi har snakket omkring spillets opbygning og hvad vi gerne vil have spillet skal indeholde.
+Under spørgsmål:
+- Hver især blev tildelt et under spørgsmål, som vedkommende svarede på, med bl.a. relevant litteratur/undersøgelser som argumentation.
+
+
+Brainstorm - ift. World of Zuul
+- Rum, personer, pointsystem/belønningssystem, objekter, karakterer, mål
+
+
+"Flow chart"
+- Udarbejdet en forløbende skitse, af rum i det kommende læringsspil (se fælles GitHub)
+  For tekst oversigt, se gruppe Google Drive, "Flow chart til skitse af spillet".
+
 
 Fraværende: Ingen.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 
+
+
+Fraværende:
