@@ -97,9 +97,6 @@ Mail til Henrik (instruktor):
 - Feedback på UML diagram.
 
 
-
-
-
 Fraværende: Lars, grundet sygdom.
 ------------------------------------------------------------------------------------------------------------------------
 
