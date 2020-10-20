@@ -82,7 +82,18 @@ Posteren skal officielt afleveres fredag d. 09.10.20 og gruppen er opmærksom p�
 Fraværende: Ingen.
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d. 
+Log d. 20.10.20   uge 43
+
+Skabte et dokument i fælles drev "Kravspecifikation", som indeholder både samtlige krav til projektet, funktionelle samt ikke-funktionelle.
+
+Mail til Henrik (instruktor):
+- Ændrede problemformuleringen til: Hvad er konsekvenserne ved økonomisk ulighed i samfundet og hvordan viser man det gennem et læringsspil?
+  "Ligger problemformuleringen vægt på, at forklare hvordan man gennem et læringsspil lærer om økonomisk ulighed fremfor, at spilleren for 
+  oplevelsen af oplysning gennem læringsspillet?"
+- Feedback på "Kravspecifikation"
 
 
-Fraværende:
+
+
+
+Fraværende: Lars, grundet sygdom.
