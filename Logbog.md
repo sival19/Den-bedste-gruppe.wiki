@@ -82,7 +82,7 @@ Posteren skal officielt afleveres fredag d. 09.10.20 og gruppen er opmærksom p�
 Fraværende: Ingen.
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d. 20.10.20   uge 43
+Log d. 20.10.20  uge 43
 
 Skabte et dokument i fælles drev "Kravspecifikation", som indeholder både samtlige krav til projektet, funktionelle samt ikke-funktionelle.
 
@@ -97,3 +97,6 @@ Mail til Henrik (instruktor):
 
 
 Fraværende: Lars, grundet sygdom.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d.   uge
