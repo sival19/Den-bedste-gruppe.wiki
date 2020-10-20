@@ -85,18 +85,16 @@ Fraværende: Ingen.
 Log d. 20.10.20  uge 43
 
 Dagsorden:
-- Skabte et dokument i fælles drev "Kravspecifikation", som indeholder samtlige krav til projektet, funktionelle samt ikke-funktionelle.
+- Hvad et dokument i fælles drev "Kravspecifikation", som indeholder samtlige krav til projektet, funktionelle samt ikke-funktionelle.
 - Navne- og udsagnsord analyse.
 - Skabte et CRC kort
 - Påbegyndte et UML diagram
 
 Mail til Henrik (instruktor):
 - Ændrede problemformuleringen til: Hvad er konsekvenserne ved økonomisk ulighed i samfundet og hvordan viser man det gennem et læringsspil?
-  "Ligger problemformuleringen vægt på, at forklare hvordan man gennem et læringsspil lærer om økonomisk ulighed fremfor, at spilleren for 
-  oplevelsen af oplysning gennem læringsspillet?"
-- Feedback på "Kravspecifikation"
-- Feedback på CRC kort
-- Feedback på UML diagram
+- Feedback på "Kravspecifikation" dokumentet.
+- Feedback på CRC kort.
+- Feedback på UML diagram.
 
 
 
