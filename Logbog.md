@@ -100,4 +100,22 @@ Mail til Henrik (instruktor):
 Fraværende: Lars, grundet sygdom.
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d.   uge
+Log d. 27.10.20   uge 44
+
+- I selskab med Henrik, bearbejdede vi UML diagrammet.
+  - Flere ændringer, deriblandt en ny class 'Controller'.
+  - Klasserne 'Characters' og 'Item' extender nu til 'InteractiveObjects'.
+
+- 
+
+
+Mail til Henrik (instruktor):
+- 
+
+Fraværende: Ingen.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d.    uge 
+
+
+------------------------------------------------------------------------------------------------------------------------
